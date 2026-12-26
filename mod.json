@@ -1,0 +1,15 @@
+{
+    "geode": "6.1.0",
+    "gd": { "win": "2.2091", "android": "2.2091", "mac": "2.2091", "ios": "2.2091" },
+    "id": "voce.dance-mod",
+    "name": "Dance Mod",
+    "version": "v1.3.0",
+    "developer": "Voce",
+    "description": "Faz o seu icone dancar no modo plataforma.",
+    "resources": { "files": ["toyota.mp3"] },
+    "settings": {
+        "style": { "type": "string", "name": "Danca", "default": "Desligado", "one-of": ["Desligado", "Balanco", "Pulo", "Giro", "Gelatina", "Moonwalk", "Toyota"] },
+        "bpm": { "type": "int", "name": "BPM", "default": 128, "min": 60, "max": 240 },
+        "intensity": { "type": "float", "name": "Intensidade", "default": 1.0, "min": 0.0, "max": 2.0 }
+    }
+}
