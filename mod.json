@@ -5,11 +5,11 @@
     "name": "Dance Mod",
     "version": "v1.3.0",
     "developer": "Voce",
-    "description": "Faz o seu icone dancar no modo plataforma.",
+    "description": "Makes your icon dance! also, theres not a translated version yet.",
     "resources": { "files": ["toyota.mp3"] },
     "settings": {
-        "style": { "type": "string", "name": "Danca", "default": "Desligado", "one-of": ["Desligado", "Balanco", "Pulo", "Giro", "Gelatina", "Moonwalk", "Toyota"] },
+        "style": { "type": "string", "name": "Dance", "default": "off", "one-of": ["off", "swing", "Jump", "Spin", "Jelly", "Moonwalk", "Toyota"] },
         "bpm": { "type": "int", "name": "BPM", "default": 128, "min": 60, "max": 240 },
-        "intensity": { "type": "float", "name": "Intensidade", "default": 1.0, "min": 0.0, "max": 2.0 }
+        "intensity": { "type": "float", "name": "Intensity", "default": 1.0, "min": 0.0, "max": 2.0 }
     }
 }
