@@ -4,7 +4,7 @@
     "id": "voce.dance-mod",
     "name": "Dance Mod",
     "version": "v1.3.0",
-    "developer": "Voce",
+    "developer": "LuckhaosFan",
     "description": "Makes your icon dance! also, theres not a translated version yet.",
     "resources": { "files": ["toyota.mp3"] },
     "settings": {
